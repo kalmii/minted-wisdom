@@ -1,0 +1,27 @@
+# Python bytecode & cache (like scripts/__pycache__)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments (if you create one locally)
+.venv/
+venv/
+env/
+
+# Environment variables & local secrets (never commit these!)
+.env
+.env.*
+*.pem
+*.key
+
+# Playwright / temporary test outputs
+test-results/
+playwright-report/
+*.log
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
