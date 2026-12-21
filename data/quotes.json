@@ -1,0 +1,1002 @@
+[
+  {
+    "id": 1,
+    "type": "quote",
+    "quote": "The stock market is a device for transferring money from the impatient to the patient.",
+    "author": "Warren Buffett",
+    "role": "Chairman & CEO, Berkshire Hathaway",
+    "category": "Investing",
+    "theme": "obsidian",
+    "posted": false
+  },
+  {
+    "id": 2,
+    "type": "quote",
+    "quote": "Price is what you pay. Value is what you get.",
+    "author": "Warren Buffett",
+    "role": "Chairman & CEO, Berkshire Hathaway",
+    "category": "Investing",
+    "theme": "emerald",
+    "posted": false
+  },
+  {
+    "id": 3,
+    "type": "quote",
+    "quote": "It is far better to buy a wonderful company at a fair price than a fair company at a wonderful price.",
+    "author": "Warren Buffett",
+    "role": "Chairman & CEO, Berkshire Hathaway",
+    "category": "Investing",
+    "theme": "navy",
+    "posted": false
+  },
+  {
+    "id": 4,
+    "type": "quote",
+    "quote": "The big money is not in the buying and the selling, but in the waiting.",
+    "author": "Charlie Munger",
+    "role": "Former Vice Chairman, Berkshire Hathaway",
+    "category": "Investing",
+    "theme": "obsidian",
+    "posted": false
+  },
+  {
+    "id": 5,
+    "type": "quote",
+    "quote": "The first rule of compounding: Never interrupt it unnecessarily.",
+    "author": "Charlie Munger",
+    "role": "Former Vice Chairman, Berkshire Hathaway",
+    "category": "Investing",
+    "theme": "emerald",
+    "posted": false
+  },
+  {
+    "id": 6,
+    "type": "quote",
+    "quote": "Don't look for the needle in the haystack. Just buy the haystack!",
+    "author": "John C. Bogle",
+    "role": "Founder, The Vanguard Group",
+    "category": "Investing",
+    "theme": "navy",
+    "posted": false
+  },
+  {
+    "id": 7,
+    "type": "quote",
+    "quote": "Time is your friend; impulse is your enemy.",
+    "author": "John C. Bogle",
+    "role": "Founder, The Vanguard Group",
+    "category": "Investing",
+    "theme": "obsidian",
+    "posted": false
+  },
+  {
+    "id": 8,
+    "type": "quote",
+    "quote": "In investing, you get what you don't pay for.",
+    "author": "John C. Bogle",
+    "role": "Founder, The Vanguard Group",
+    "category": "Investing",
+    "theme": "emerald",
+    "posted": false
+  },
+  {
+    "id": 9,
+    "type": "quote",
+    "quote": "Know what you own, and know why you own it.",
+    "author": "Peter Lynch",
+    "role": "Former Manager, Fidelity Magellan Fund",
+    "category": "Investing",
+    "theme": "navy",
+    "posted": false
+  },
+  {
+    "id": 10,
+    "type": "quote",
+    "quote": "An investment operation is one which, upon thorough analysis, promises safety of principal and an adequate return.",
+    "author": "Benjamin Graham",
+    "role": "Author, The Intelligent Investor",
+    "category": "Investing",
+    "theme": "obsidian",
+    "posted": false
+  },
+  {
+    "id": 11,
+    "type": "quote",
+    "quote": "In the short run, the market is a voting machine but in the long run, it is a weighing machine.",
+    "author": "Benjamin Graham",
+    "role": "Father of Value Investing",
+    "category": "Investing",
+    "theme": "emerald",
+    "posted": false
+  },
+  {
+    "id": 12,
+    "type": "quote",
+    "quote": "The essence of investment management is the management of risks, not the management of returns.",
+    "author": "Benjamin Graham",
+    "role": "Father of Value Investing",
+    "category": "Investing",
+    "theme": "navy",
+    "posted": false
+  },
+  {
+    "id": 13,
+    "type": "quote",
+    "quote": "If you aren't willing to own a stock for ten years, don't even think about owning it for ten minutes.",
+    "author": "Warren Buffett",
+    "role": "Chairman & CEO, Berkshire Hathaway",
+    "category": "Investing",
+    "theme": "obsidian",
+    "posted": false
+  },
+  {
+    "id": 14,
+    "type": "quote",
+    "quote": "Behind every stock is a company. Find out what it's doing.",
+    "author": "Peter Lynch",
+    "role": "Former Manager, Fidelity Magellan Fund",
+    "category": "Investing",
+    "theme": "emerald",
+    "posted": false
+  },
+  {
+    "id": 15,
+    "type": "quote",
+    "quote": "Rule No. 1: Never lose money. Rule No. 2: Never forget Rule No. 1.",
+    "author": "Warren Buffett",
+    "role": "Chairman & CEO, Berkshire Hathaway",
+    "category": "Investing",
+    "theme": "navy",
+    "posted": false
+  },
+  {
+    "id": 16,
+    "type": "quote",
+    "quote": "Someone's sitting in the shade today because someone planted a tree a long time ago.",
+    "author": "Warren Buffett",
+    "role": "Chairman & CEO, Berkshire Hathaway",
+    "category": "Investing",
+    "theme": "obsidian",
+    "posted": false
+  },
+  {
+    "id": 17,
+    "type": "quote",
+    "quote": "It is not whether you're right or wrong that's important, but how much money you make when you're right and how much you lose when you're wrong.",
+    "author": "George Soros",
+    "role": "Founder, Quantum Fund",
+    "category": "Investing",
+    "theme": "emerald",
+    "posted": false
+  },
+  {
+    "id": 18,
+    "type": "quote",
+    "quote": "Invert, always invert.",
+    "author": "Charlie Munger",
+    "role": "Former Vice Chairman, Berkshire Hathaway",
+    "category": "Investing",
+    "theme": "navy",
+    "posted": false
+  },
+  {
+    "id": 19,
+    "type": "concept",
+    "quote": "The discount between an asset's intrinsic value and its market price. Buying with a wide buffer protects investors against forecasting errors and unexpected downturns.",
+    "author": "Margin of Safety",
+    "role": "Benjamin Graham / Value Investing",
+    "category": "Investing",
+    "theme": "obsidian",
+    "posted": false
+  },
+  {
+    "id": 20,
+    "type": "concept",
+    "quote": "Reinvesting earnings so that future returns generate their own returns. Over long horizons, growth accelerates exponentially rather than linearly.",
+    "author": "Compound Interest",
+    "role": "Core Financial Principle",
+    "category": "Investing",
+    "theme": "emerald",
+    "posted": false
+  },
+  {
+    "id": 21,
+    "type": "concept",
+    "quote": "Investing a fixed dollar amount at regular intervals regardless of price. You automatically buy more shares when prices are low and fewer when prices are high.",
+    "author": "Dollar-Cost Averaging",
+    "role": "Portfolio Strategy / Systematic Investing",
+    "category": "Investing",
+    "theme": "navy",
+    "posted": false
+  },
+  {
+    "id": 22,
+    "type": "concept",
+    "quote": "Combining uncorrelated assets reduces overall portfolio volatility without necessarily sacrificing expected return. It is widely known as investing's only free lunch.",
+    "author": "Diversification",
+    "role": "Harry Markowitz / Modern Portfolio Theory",
+    "category": "Investing",
+    "theme": "obsidian",
+    "posted": false
+  },
+  {
+    "id": 23,
+    "type": "concept",
+    "quote": "A durable competitive advantage—such as brand, network effects, or switching costs—that shields a company's profits from competitors over time.",
+    "author": "Economic Moat",
+    "role": "Warren Buffett / Business Strategy",
+    "category": "Investing",
+    "theme": "emerald",
+    "posted": false
+  },
+  {
+    "id": 24,
+    "type": "concept",
+    "quote": "The range of industries and businesses an investor truly understands. Staying inside it reduces costly blind spots and unforced mistakes.",
+    "author": "Circle of Competence",
+    "role": "Warren Buffett & Charlie Munger",
+    "category": "Investing",
+    "theme": "navy",
+    "posted": false
+  },
+  {
+    "id": 25,
+    "type": "concept",
+    "quote": "The value of the next best alternative forgone when making a financial choice. Every dollar spent or invested carries the hidden cost of what else it could earn.",
+    "author": "Opportunity Cost",
+    "role": "Friedrich von Wieser / Microeconomics",
+    "category": "Investing",
+    "theme": "obsidian",
+    "posted": false
+  },
+  {
+    "id": 26,
+    "type": "quote",
+    "quote": "I used to think that if there was reincarnation, I wanted to come back as the president or the pope or as a .400 baseball hitter. But now I would like to come back as the bond market. You can intimidate everybody.",
+    "author": "James Carville",
+    "role": "Political Strategist & Commentator",
+    "category": "Bonds",
+    "theme": "emerald",
+    "posted": false
+  },
+  {
+    "id": 27,
+    "type": "quote",
+    "quote": "There is no such thing as a bad bond, only a bad price.",
+    "author": "Bill Gross",
+    "role": "Co-Founder, PIMCO",
+    "category": "Bonds",
+    "theme": "navy",
+    "posted": false
+  },
+  {
+    "id": 28,
+    "type": "quote",
+    "quote": "In the bond market, the return of your money matters just as much as the return on your money.",
+    "author": "Howard Marks",
+    "role": "Co-Chairman, Oaktree Capital Management",
+    "category": "Bonds",
+    "theme": "obsidian",
+    "posted": false
+  },
+  {
+    "id": 29,
+    "type": "quote",
+    "quote": "Interest rates are to asset prices what gravity is to the apple.",
+    "author": "Warren Buffett",
+    "role": "Chairman & CEO, Berkshire Hathaway",
+    "category": "Bonds",
+    "theme": "emerald",
+    "posted": false
+  },
+  {
+    "id": 30,
+    "type": "quote",
+    "quote": "It is usually a mistake to reach for yield in the bond market when you are not being paid for the extra risk.",
+    "author": "Howard Marks",
+    "role": "Co-Chairman, Oaktree Capital Management",
+    "category": "Bonds",
+    "theme": "navy",
+    "posted": false
+  },
+  {
+    "id": 31,
+    "type": "quote",
+    "quote": "The safest way to try to get what you want is to try to deserve what you want.",
+    "author": "Charlie Munger",
+    "role": "Former Vice Chairman, Berkshire Hathaway",
+    "category": "Bonds",
+    "theme": "obsidian",
+    "posted": false
+  },
+  {
+    "id": 32,
+    "type": "quote",
+    "quote": "High-grade bonds are supposed to be the anchor of a portfolio, not its roller coaster.",
+    "author": "John C. Bogle",
+    "role": "Founder, The Vanguard Group",
+    "category": "Bonds",
+    "theme": "emerald",
+    "posted": false
+  },
+  {
+    "id": 33,
+    "type": "quote",
+    "quote": "The return of a bond is mathematically bound by its starting yield if held to maturity without default.",
+    "author": "Martin Leibowitz",
+    "role": "Fixed-Income Theorist & Author",
+    "category": "Bonds",
+    "theme": "navy",
+    "posted": false
+  },
+  {
+    "id": 34,
+    "type": "quote",
+    "quote": "The riskiest thing in the world is the belief that there's no risk.",
+    "author": "Howard Marks",
+    "role": "Co-Chairman, Oaktree Capital Management",
+    "category": "Bonds",
+    "theme": "obsidian",
+    "posted": false
+  },
+  {
+    "id": 35,
+    "type": "quote",
+    "quote": "Credit is the lifeblood of the modern economy; when it freezes, everything slows down.",
+    "author": "Ben Bernanke",
+    "role": "Former Chair, Federal Reserve",
+    "category": "Bonds",
+    "theme": "emerald",
+    "posted": false
+  },
+  {
+    "id": 36,
+    "type": "quote",
+    "quote": "Neither a borrower nor a lender be; for loan oft loses both itself and friend.",
+    "author": "William Shakespeare",
+    "role": "Hamlet, Act I, Scene III",
+    "category": "Bonds",
+    "theme": "navy",
+    "posted": false
+  },
+  {
+    "id": 37,
+    "type": "quote",
+    "quote": "The real rate of interest is the price of time.",
+    "author": "Irving Fisher",
+    "role": "Economist, Yale University",
+    "category": "Bonds",
+    "theme": "obsidian",
+    "posted": false
+  },
+  {
+    "id": 38,
+    "type": "quote",
+    "quote": "The defensive (or passive) investor will place his chief emphasis on the avoidance of serious mistakes or losses.",
+    "author": "Benjamin Graham",
+    "role": "Author, The Intelligent Investor",
+    "category": "Bonds",
+    "theme": "emerald",
+    "posted": false
+  },
+  {
+    "id": 39,
+    "type": "quote",
+    "quote": "Risk is not inherent in an investment; it is always relative to the price paid.",
+    "author": "Seth Klarman",
+    "role": "CEO, Baupost Group",
+    "category": "Bonds",
+    "theme": "navy",
+    "posted": false
+  },
+  {
+    "id": 40,
+    "type": "quote",
+    "quote": "The most dangerous words in investing are: 'This time it's different.'",
+    "author": "John Templeton",
+    "role": "Founder, Templeton Growth Fund",
+    "category": "Bonds",
+    "theme": "obsidian",
+    "posted": false
+  },
+  {
+    "id": 41,
+    "type": "quote",
+    "quote": "When money realizes that it is in good hands, it wants to stay and multiply in those hands.",
+    "author": "Idowu Koyenikan",
+    "role": "Author, Wealth for All",
+    "category": "Bonds",
+    "theme": "emerald",
+    "posted": false
+  },
+  {
+    "id": 42,
+    "type": "quote",
+    "quote": "Rule of fixed income: when yields rise, existing bond prices fall—and vice versa.",
+    "author": "Burton Malkiel",
+    "role": "Author, A Random Walk Down Wall Street",
+    "category": "Bonds",
+    "theme": "navy",
+    "posted": false
+  },
+  {
+    "id": 43,
+    "type": "concept",
+    "quote": "The total annualized return an investor earns if a bond is held until maturity, assuming all coupons are reinvested at the same rate and no default occurs.",
+    "author": "Yield to Maturity",
+    "role": "Fixed-Income Valuation / Bond Math",
+    "category": "Bonds",
+    "theme": "obsidian",
+    "posted": false
+  },
+  {
+    "id": 44,
+    "type": "concept",
+    "quote": "A measure of a bond's price sensitivity to interest rate changes. Longer duration means bigger price swings when yields move by one percentage point.",
+    "author": "Bond Duration",
+    "role": "Frederick Macaulay / Fixed-Income Risk",
+    "category": "Bonds",
+    "theme": "emerald",
+    "posted": false
+  },
+  {
+    "id": 45,
+    "type": "concept",
+    "quote": "A graph plotting yields of bonds with equal credit quality across different maturities. An inverted curve, where short rates exceed long rates, often signals recession.",
+    "author": "Yield Curve",
+    "role": "Fixed-Income & Macro Indicator",
+    "category": "Bonds",
+    "theme": "navy",
+    "posted": false
+  },
+  {
+    "id": 46,
+    "type": "concept",
+    "quote": "The extra yield a corporate or risky bond pays above a comparable government bond to compensate investors for default risk.",
+    "author": "Credit Spread",
+    "role": "Fixed-Income Risk Pricing",
+    "category": "Bonds",
+    "theme": "obsidian",
+    "posted": false
+  },
+  {
+    "id": 47,
+    "type": "concept",
+    "quote": "Nominal interest rates roughly equal the real interest rate plus expected inflation. Rising inflation expectations push bond yields higher.",
+    "author": "Fisher Effect",
+    "role": "Irving Fisher / Monetary Economics",
+    "category": "Bonds",
+    "theme": "emerald",
+    "posted": false
+  },
+  {
+    "id": 48,
+    "type": "concept",
+    "quote": "Measures how a bond's duration changes as interest rates shift. Positive convexity cushions price drops when rates rise and amplifies gains when rates fall.",
+    "author": "Convexity",
+    "role": "Fixed-Income Analytics",
+    "category": "Bonds",
+    "theme": "navy",
+    "posted": false
+  },
+  {
+    "id": 49,
+    "type": "concept",
+    "quote": "Building a portfolio of bonds with staggered maturity dates. As each bond matures, proceeds are reinvested at current rates to manage interest rate risk.",
+    "author": "Bond Ladder",
+    "role": "Fixed-Income Portfolio Strategy",
+    "category": "Bonds",
+    "theme": "obsidian",
+    "posted": false
+  },
+  {
+    "id": 50,
+    "type": "concept",
+    "quote": "The risk that a bond issuer will fail to make scheduled interest payments or repay principal at maturity, reflected in credit ratings.",
+    "author": "Default Risk",
+    "role": "Credit Analysis / Fixed Income",
+    "category": "Bonds",
+    "theme": "emerald",
+    "posted": false
+  },
+  {
+    "id": 51,
+    "type": "quote",
+    "quote": "Inflation is always and everywhere a monetary phenomenon in the sense that it is and can be produced only by a more rapid increase in the quantity of money than in output.",
+    "author": "Milton Friedman",
+    "role": "Nobel Laureate in Economics",
+    "category": "Macro",
+    "theme": "navy",
+    "posted": false
+  },
+  {
+    "id": 52,
+    "type": "quote",
+    "quote": "Markets can remain irrational longer than you can remain solvent.",
+    "author": "John Maynard Keynes",
+    "role": "British Economist & Author",
+    "category": "Macro",
+    "theme": "obsidian",
+    "posted": false
+  },
+  {
+    "id": 53,
+    "type": "quote",
+    "quote": "In the long run we are all dead.",
+    "author": "John Maynard Keynes",
+    "role": "British Economist & Author",
+    "category": "Macro",
+    "theme": "emerald",
+    "posted": false
+  },
+  {
+    "id": 54,
+    "type": "quote",
+    "quote": "It is not from the benevolence of the butcher, the brewer, or the baker that we expect our dinner, but from their regard to their own interest.",
+    "author": "Adam Smith",
+    "role": "Author, The Wealth of Nations",
+    "category": "Macro",
+    "theme": "navy",
+    "posted": false
+  },
+  {
+    "id": 55,
+    "type": "quote",
+    "quote": "The curious task of economics is to demonstrate to men how little they really know about what they imagine they can design.",
+    "author": "Friedrich Hayek",
+    "role": "Nobel Laureate in Economics",
+    "category": "Macro",
+    "theme": "obsidian",
+    "posted": false
+  },
+  {
+    "id": 56,
+    "type": "quote",
+    "quote": "Inflation is taxation without legislation.",
+    "author": "Milton Friedman",
+    "role": "Nobel Laureate in Economics",
+    "category": "Macro",
+    "theme": "emerald",
+    "posted": false
+  },
+  {
+    "id": 57,
+    "type": "quote",
+    "quote": "The difficulty lies not so much in developing new ideas as in escaping from old ones.",
+    "author": "John Maynard Keynes",
+    "role": "British Economist & Author",
+    "category": "Macro",
+    "theme": "navy",
+    "posted": false
+  },
+  {
+    "id": 58,
+    "type": "quote",
+    "quote": "There is no such thing as a free lunch.",
+    "author": "Milton Friedman",
+    "role": "Nobel Laureate in Economics",
+    "category": "Macro",
+    "theme": "obsidian",
+    "posted": false
+  },
+  {
+    "id": 59,
+    "type": "quote",
+    "quote": "The single greatest edge an investor can have is a long-term orientation.",
+    "author": "Seth Klarman",
+    "role": "CEO, Baupost Group",
+    "category": "Macro",
+    "theme": "emerald",
+    "posted": false
+  },
+  {
+    "id": 60,
+    "type": "quote",
+    "quote": "An economy is a complex adaptive system, not a machine.",
+    "author": "Ray Dalio",
+    "role": "Founder, Bridgewater Associates",
+    "category": "Macro",
+    "theme": "navy",
+    "posted": false
+  },
+  {
+    "id": 61,
+    "type": "quote",
+    "quote": "Compound economic growth comes from rising productivity—producing more output per hour worked.",
+    "author": "Paul Krugman",
+    "role": "Nobel Laureate in Economics",
+    "category": "Macro",
+    "theme": "obsidian",
+    "posted": false
+  },
+  {
+    "id": 62,
+    "type": "quote",
+    "quote": "To expect a country to grow rich by restricting trade is like expecting a family to grow rich by refusing to buy from others.",
+    "author": "David Ricardo",
+    "role": "Classical Economist",
+    "category": "Macro",
+    "theme": "emerald",
+    "posted": false
+  },
+  {
+    "id": 63,
+    "type": "quote",
+    "quote": "The fundamental economic problem is scarcity: limited resources competing against unlimited human wants.",
+    "author": "Lionel Robbins",
+    "role": "British Economist, LSE",
+    "category": "Macro",
+    "theme": "navy",
+    "posted": false
+  },
+  {
+    "id": 64,
+    "type": "quote",
+    "quote": "Financial history is the story of cycles—excess, correction, recovery, and the illusion that this cycle will never end.",
+    "author": "Howard Marks",
+    "role": "Co-Chairman, Oaktree Capital Management",
+    "category": "Macro",
+    "theme": "obsidian",
+    "posted": false
+  },
+  {
+    "id": 65,
+    "type": "quote",
+    "quote": "Stability leads to instability. The more stable things become and the longer things are stable, the more unstable they will be when the crisis hits.",
+    "author": "Hyman Minsky",
+    "role": "American Economist",
+    "category": "Macro",
+    "theme": "emerald",
+    "posted": false
+  },
+  {
+    "id": 66,
+    "type": "quote",
+    "quote": "Money is a matter of functions four: a medium, a measure, a standard, a store.",
+    "author": "William Stanley Jevons",
+    "role": "British Economist & Logician",
+    "category": "Macro",
+    "theme": "navy",
+    "posted": false
+  },
+  {
+    "id": 67,
+    "type": "quote",
+    "quote": "If soldiers are not to cross international boundaries, goods must do so.",
+    "author": "Otto T. Mallery",
+    "role": "Author, Economic Union and Durable Peace (1943)",
+    "category": "Macro",
+    "theme": "obsidian",
+    "posted": false
+  },
+  {
+    "id": 68,
+    "type": "quote",
+    "quote": "The real wealth of a nation is its capacity to produce goods and services that improve human well-being.",
+    "author": "Adam Smith",
+    "role": "Author, The Wealth of Nations",
+    "category": "Macro",
+    "theme": "emerald",
+    "posted": false
+  },
+  {
+    "id": 69,
+    "type": "concept",
+    "quote": "Individuals pursuing their own self-interest in free markets inadvertently guide resources toward society's needs through price signals.",
+    "author": "Invisible Hand",
+    "role": "Adam Smith / Classical Economics",
+    "category": "Macro",
+    "theme": "navy",
+    "posted": false
+  },
+  {
+    "id": 70,
+    "type": "concept",
+    "quote": "The process by which new innovations and business models relentlessly replace outdated ones, driving long-term economic growth and productivity.",
+    "author": "Creative Destruction",
+    "role": "Joseph Schumpeter / Economic Growth",
+    "category": "Macro",
+    "theme": "obsidian",
+    "posted": false
+  },
+  {
+    "id": 71,
+    "type": "concept",
+    "quote": "Even if one country is better at producing everything, both nations gain by specializing in what they make at the lowest opportunity cost and trading.",
+    "author": "Comparative Advantage",
+    "role": "David Ricardo / Trade Theory",
+    "category": "Macro",
+    "theme": "emerald",
+    "posted": false
+  },
+  {
+    "id": 72,
+    "type": "concept",
+    "quote": "Newly created money does not enter the economy evenly; early recipients benefit from spending before prices rise, while late recipients face higher inflation first.",
+    "author": "Cantillon Effect",
+    "role": "Richard Cantillon / Monetary Economics",
+    "category": "Macro",
+    "theme": "navy",
+    "posted": false
+  },
+  {
+    "id": 73,
+    "type": "concept",
+    "quote": "An economic environment combining stagnant growth, high unemployment, and persistently high inflation, making central bank policy trade-offs painful.",
+    "author": "Stagflation",
+    "role": "Macroeconomics / Policy Trade-Offs",
+    "category": "Macro",
+    "theme": "obsidian",
+    "posted": false
+  },
+  {
+    "id": 74,
+    "type": "concept",
+    "quote": "A central bank buying government bonds and assets with newly created reserves to lower long-term interest rates and stimulate lending when short rates hit zero.",
+    "author": "Quantitative Easing",
+    "role": "Modern Monetary Policy",
+    "category": "Macro",
+    "theme": "emerald",
+    "posted": false
+  },
+  {
+    "id": 75,
+    "type": "concept",
+    "quote": "The principle that bad money drives out good money from circulation when people hoard the more valuable currency and spend the debased one.",
+    "author": "Gresham's Law",
+    "role": "Thomas Gresham / Monetary History",
+    "category": "Macro",
+    "theme": "navy",
+    "posted": false
+  },
+  {
+    "id": 76,
+    "type": "quote",
+    "quote": "Be fearful when others are greedy, and greedy when others are fearful.",
+    "author": "Warren Buffett",
+    "role": "Chairman & CEO, Berkshire Hathaway",
+    "category": "Market Psychology",
+    "theme": "obsidian",
+    "posted": false
+  },
+  {
+    "id": 77,
+    "type": "quote",
+    "quote": "The investor's chief problem—and even his worst enemy—is likely to be himself.",
+    "author": "Benjamin Graham",
+    "role": "Author, The Intelligent Investor",
+    "category": "Market Psychology",
+    "theme": "emerald",
+    "posted": false
+  },
+  {
+    "id": 78,
+    "type": "quote",
+    "quote": "Far more money has been lost by investors trying to anticipate corrections, than lost in the corrections themselves.",
+    "author": "Peter Lynch",
+    "role": "Former Manager, Fidelity Magellan Fund",
+    "category": "Market Psychology",
+    "theme": "navy",
+    "posted": false
+  },
+  {
+    "id": 79,
+    "type": "quote",
+    "quote": "Bull markets are born on pessimism, grow on skepticism, mature on optimism, and die on euphoria.",
+    "author": "John Templeton",
+    "role": "Founder, Templeton Growth Fund",
+    "category": "Market Psychology",
+    "theme": "obsidian",
+    "posted": false
+  },
+  {
+    "id": 80,
+    "type": "quote",
+    "quote": "We don't have to be smarter than the rest. We have to be more disciplined than the rest.",
+    "author": "Warren Buffett",
+    "role": "Chairman & CEO, Berkshire Hathaway",
+    "category": "Market Psychology",
+    "theme": "emerald",
+    "posted": false
+  },
+  {
+    "id": 81,
+    "type": "quote",
+    "quote": "Doing well with money has a little to do with how smart you are and a lot to do with how you behave.",
+    "author": "Morgan Housel",
+    "role": "Author, The Psychology of Money",
+    "category": "Market Psychology",
+    "theme": "navy",
+    "posted": false
+  },
+  {
+    "id": 82,
+    "type": "quote",
+    "quote": "Nothing so undermines your financial judgment as the sight of your neighbor getting rich.",
+    "author": "John Kenneth Galbraith",
+    "role": "Economist, Harvard University",
+    "category": "Market Psychology",
+    "theme": "obsidian",
+    "posted": false
+  },
+  {
+    "id": 83,
+    "type": "quote",
+    "quote": "It is remarkable how much long-term advantage people like us have gotten by trying to be consistently not stupid, instead of trying to be very intelligent.",
+    "author": "Charlie Munger",
+    "role": "Former Vice Chairman, Berkshire Hathaway",
+    "category": "Market Psychology",
+    "theme": "emerald",
+    "posted": false
+  },
+  {
+    "id": 84,
+    "type": "quote",
+    "quote": "The individual investor should act consistently as an investor and not as a speculator.",
+    "author": "Benjamin Graham",
+    "role": "Author, The Intelligent Investor",
+    "category": "Market Psychology",
+    "theme": "navy",
+    "posted": false
+  },
+  {
+    "id": 85,
+    "type": "quote",
+    "quote": "In the investing world, temperament is often more important than intellect.",
+    "author": "Warren Buffett",
+    "role": "Chairman & CEO, Berkshire Hathaway",
+    "category": "Market Psychology",
+    "theme": "obsidian",
+    "posted": false
+  },
+  {
+    "id": 86,
+    "type": "quote",
+    "quote": "The market does not know you own it.",
+    "author": "Peter Lynch",
+    "role": "Former Manager, Fidelity Magellan Fund",
+    "category": "Market Psychology",
+    "theme": "emerald",
+    "posted": false
+  },
+  {
+    "id": 87,
+    "type": "quote",
+    "quote": "We are not afraid of volatility; we are afraid of permanent loss of capital.",
+    "author": "Howard Marks",
+    "role": "Co-Chairman, Oaktree Capital Management",
+    "category": "Market Psychology",
+    "theme": "navy",
+    "posted": false
+  },
+  {
+    "id": 88,
+    "type": "quote",
+    "quote": "Planning is important, but the most important part of every plan is to plan on the plan not going according to plan.",
+    "author": "Morgan Housel",
+    "role": "Author, The Psychology of Money",
+    "category": "Market Psychology",
+    "theme": "obsidian",
+    "posted": false
+  },
+  {
+    "id": 89,
+    "type": "quote",
+    "quote": "Show me the incentive and I will show you the outcome.",
+    "author": "Charlie Munger",
+    "role": "Former Vice Chairman, Berkshire Hathaway",
+    "category": "Market Psychology",
+    "theme": "emerald",
+    "posted": false
+  },
+  {
+    "id": 90,
+    "type": "quote",
+    "quote": "Practical men, who believe themselves to be quite exempt from any intellectual influences, are usually the slaves of some defunct economist.",
+    "author": "John Maynard Keynes",
+    "role": "Author, The General Theory",
+    "category": "Market Psychology",
+    "theme": "navy",
+    "posted": false
+  },
+  {
+    "id": 91,
+    "type": "quote",
+    "quote": "A market downturn doesn't begin with bad news; it begins with excessive optimism priced to perfection.",
+    "author": "Howard Marks",
+    "role": "Co-Chairman, Oaktree Capital Management",
+    "category": "Market Psychology",
+    "theme": "obsidian",
+    "posted": false
+  },
+  {
+    "id": 92,
+    "type": "quote",
+    "quote": "Rely on the ordinary virtues that intelligent, balanced human beings have relied on for centuries: common sense, thrift, realistic expectations, patience, and perseverance.",
+    "author": "John C. Bogle",
+    "role": "Founder, The Vanguard Group",
+    "category": "Market Psychology",
+    "theme": "emerald",
+    "posted": false
+  },
+  {
+    "id": 93,
+    "type": "concept",
+    "quote": "Graham's allegory of an emotional business partner who quotes wildly different prices every day. Smart investors profit from his moods instead of following them.",
+    "author": "Mr. Market",
+    "role": "Benjamin Graham / Value Investing",
+    "category": "Market Psychology",
+    "theme": "navy",
+    "posted": false
+  },
+  {
+    "id": 94,
+    "type": "concept",
+    "quote": "Investors often pick stocks not based on fundamental value, but on what they think other investors will find popular next.",
+    "author": "Keynesian Beauty Contest",
+    "role": "John Maynard Keynes / Market Behavior",
+    "category": "Market Psychology",
+    "theme": "obsidian",
+    "posted": false
+  },
+  {
+    "id": 95,
+    "type": "concept",
+    "quote": "Buying an overpriced asset solely because you believe someone else will pay an even higher price for it later, ignoring underlying value.",
+    "author": "Greater Fool Theory",
+    "role": "Behavioral Finance / Asset Bubbles",
+    "category": "Market Psychology",
+    "theme": "emerald",
+    "posted": false
+  },
+  {
+    "id": 96,
+    "type": "concept",
+    "quote": "The psychological finding that losing $100 hurts roughly twice as much as gaining $100 feels good, pushing investors to panic-sell winners or hold losers.",
+    "author": "Loss Aversion",
+    "role": "Daniel Kahneman & Amos Tversky",
+    "category": "Market Psychology",
+    "theme": "navy",
+    "posted": false
+  },
+  {
+    "id": 97,
+    "type": "concept",
+    "quote": "The tendency to seek out information that confirms what you already believe about an investment while dismissing evidence that contradicts it.",
+    "author": "Confirmation Bias",
+    "role": "Behavioral Economics / Cognitive Bias",
+    "category": "Market Psychology",
+    "theme": "obsidian",
+    "posted": false
+  },
+  {
+    "id": 98,
+    "type": "concept",
+    "quote": "Relying too heavily on the first piece of information you hear—such as a stock's past high—when deciding what an asset is worth today.",
+    "author": "Anchoring Bias",
+    "role": "Daniel Kahneman & Amos Tversky",
+    "category": "Market Psychology",
+    "theme": "emerald",
+    "posted": false
+  },
+  {
+    "id": 99,
+    "type": "concept",
+    "quote": "Mimicking the crowd's buying or selling decisions instead of relying on independent analysis, fueling both speculative bubbles and market panics.",
+    "author": "Herd Mentality",
+    "role": "Behavioral Finance / Market Cycles",
+    "category": "Market Psychology",
+    "theme": "navy",
+    "posted": false
+  },
+  {
+    "id": 100,
+    "type": "concept",
+    "quote": "Overweighting recent market events when forecasting the future—assuming a booming market will keep rising or a falling market will keep crashing.",
+    "author": "Recency Bias",
+    "role": "Behavioral Economics / Investor Psychology",
+    "category": "Market Psychology",
+    "theme": "obsidian",
+    "posted": false
+  }
+]
