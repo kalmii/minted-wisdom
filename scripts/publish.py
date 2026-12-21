@@ -16,7 +16,7 @@ QUOTES_PATH = ROOT_DIR / "data" / "quotes.json"
 TEMPLATE_PATH = ROOT_DIR / "templates" / "card.html"
 OUTPUT_IMAGE_PATH = ROOT_DIR / "public" / "latest.jpg"
 
-GRAPH_API_BASE = "https://graph.instagram.com/v27.0"
+GRAPH_API_BASE = "https://graph.facebook.com/v27.0"
 VALID_THEMES = {"obsidian", "emerald", "navy"}
 HTTP_TIMEOUT_SECONDS = 30
 POLL_INTERVAL_SECONDS = 5
