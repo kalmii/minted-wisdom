@@ -52,7 +52,7 @@ jobs:
           git push
 
       - name: Wait for GitHub Pages propagation
-        run: sleep 30
+        run: sleep 120
 
       - name: Publish quote to Instagram
         env:
